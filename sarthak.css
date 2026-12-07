@@ -1,0 +1,442 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #101820;
+    color: #f5f5f5;
+
+    --accent: #ff7b25;
+    --accent-light: #ff9a59;
+
+    transition: background-color 0.4s, color 0.4s;
+}
+
+
+/* Header */
+
+header {
+    background-color: #101820;
+    padding: 20px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    border-bottom: 1px solid #283744;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+
+/* Navigation */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #d5dce2;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--accent);
+}
+
+
+/* Theme Change Button */
+
+.theme-btn {
+    padding: 12px 20px;
+
+    background-color: var(--accent);
+    color: #101820;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-btn:hover {
+    background-color: var(--accent-light);
+    transform: translateY(-3px);
+}
+
+
+/* Hero Section */
+
+.hero {
+    padding: 70px 10%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+
+    background-color: #15202b;
+}
+
+.hero-text {
+    width: 60%;
+}
+
+.intro {
+    color: var(--accent);
+    letter-spacing: 3px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero h2 {
+    font-size: 20px;
+    color: #bdc9d3;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #aebbc5;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+
+/* Explore Button */
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 24px;
+
+    background-color: var(--accent);
+    color: #101820;
+
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--accent-light);
+    transform: translateY(-3px);
+}
+
+
+/* Profile Photo */
+
+.profile-box img {
+    width: 240px;
+    height: 240px;
+
+    border-radius: 50%;
+    border: 6px solid var(--accent);
+
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.profile-box img:hover {
+    transform: scale(1.05);
+}
+
+
+/* Common Sections */
+
+.section {
+    padding: 70px 10%;
+}
+
+.alt-bg {
+    background-color: #17232d;
+}
+
+.section-label {
+    color: var(--accent);
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.section h2 {
+    font-size: 34px;
+    margin-bottom: 30px;
+}
+
+.section h2 span {
+    color: var(--accent);
+}
+
+
+/* Cards */
+
+.card {
+    background-color: #1d2b36;
+
+    padding: 30px;
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+
+    line-height: 1.8;
+}
+
+.card a {
+    color: var(--accent-light);
+    text-decoration: none;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+
+/* Skills and Projects Rows */
+
+.row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+/* Skill Cards */
+
+.skill-card {
+    background-color: #253440;
+
+    padding: 25px;
+    border-radius: 8px;
+    border-bottom: 4px solid var(--accent);
+
+    width: 22%;
+    min-width: 180px;
+
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+}
+
+.skill-card h3 {
+    margin-bottom: 10px;
+    color: var(--accent);
+}
+
+
+/* Project Cards */
+
+.project-card {
+    background-color: #1d2b36;
+
+    padding: 25px;
+    border-radius: 8px;
+    border-top: 4px solid var(--accent);
+
+    width: 31%;
+    min-width: 220px;
+
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+.project-card .number {
+    color: var(--accent);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.project-card h3 {
+    margin: 12px 0;
+}
+
+.project-card p {
+    color: #bdc9d3;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.project-card span {
+    color: var(--accent-light);
+    font-size: 13px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #0b1117;
+    padding: 20px;
+    text-align: center;
+    color: #aebbc5;
+}
+
+
+/* =================================
+   THEME 1: ORANGE
+================================= */
+
+body.orange-theme {
+    --accent: #ff7b25;
+    --accent-light: #ff9a59;
+}
+
+
+/* =================================
+   THEME 2: BLUE
+================================= */
+
+body.blue-theme {
+    --accent: #00d2ff;
+    --accent-light: #64e5ff;
+}
+
+
+/* =================================
+   THEME 3: PURPLE
+================================= */
+
+body.purple-theme {
+    --accent: #b388ff;
+    --accent-light: #d0b5ff;
+}
+
+
+/* =================================
+   THEME 4: GREEN
+================================= */
+
+body.green-theme {
+    --accent: #00e6a0;
+    --accent-light: #66ffc8;
+}
+
+
+/* =================================
+   THEME 5: PINK
+================================= */
+
+body.pink-theme {
+    --accent: #ff5fa2;
+    --accent-light: #ff9fc7;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .skill-card {
+        width: 45%;
+    }
+
+    .project-card {
+        width: 45%;
+    }
+
+}
+
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .profile-box img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .section {
+        padding: 50px 6%;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+
+    .skill-card,
+    .project-card {
+        width: 100%;
+    }
+
+}
